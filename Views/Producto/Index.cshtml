@@ -1,0 +1,25 @@
+﻿@model IEnumerable<CRUD.Models.Producto> // vista para mostrar una lista de productos
+
+<div class="row">
+    <table>
+        <thead>
+            <tr>
+                <td>@Html.DisplayNameFor(p => p.Id)</td>
+                <td>@Html.DisplayNameFor(p => p.Nombre)</td>
+                <td>@Html.DisplayNameFor(p => p.Precio)</td>
+                <td>@Html.DisplayNameFor(p => p.Stock)</td>
+                <td>Acciones></td>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.Id)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Nombre)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Precio)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Stock)</td>
+                </tr>
+            }
+    </table>
+</div>
